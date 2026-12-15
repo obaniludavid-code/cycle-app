@@ -13,10 +13,10 @@ if st.button("Calculate 💖"):
     st.balloons()
 
 date_str = next_period.strftime("%Y%m%d")
-    cal_url = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text=Next Period - My Cycle Calculator&dates={date_str}/{date_str}&details=Your next period is expected today."
-    st.link_button("Add Next Period to Google Calendar", cal_url)
+cal_url = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text=Next Period - My Cycle Calculator&dates={date_str}/{date_str}&details=Your next period is expected today."
+st.link_button("Add Next Period to Google Calendar", cal_url)
 
-    ovulation = last + timedelta(days=cycle-14)
-    ovu_str = ovulation.strftime("%Y%m%d")
-    ovu_url = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ovulation Day&dates={ovu_str}/{ovu_str}&details=Ovulation day."
-    st.link_button("Add Ovulation to Google Calendar", ovu_url)
+ovulation = last + timedelta(days=cycle-14)
+ovu_str = ovulation.strftime("%Y%m%d")
+ovu_url = f"https://calendar.google.com/calendar/render?action=TEMPLATE&text=Ovulation Day&dates={ovu_str}/{ovu_str}&details=Ovulation day."
+st.link_button("Add Ovulation to Google Calendar", ovu_url)
